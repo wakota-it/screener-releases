@@ -1,0 +1,10 @@
+{
+  "macos": {
+    "version": "1.1.1",
+    "url": "https://github.com/wakota-it/screener-releases/releases/tag/macos-v1.1.1",
+    "notes": {
+      "pl": "Poprawka: zakładka „Skróty” w ustawieniach nie zamyka już aplikacji.",
+      "en": "Fix: the Shortcuts settings tab no longer crashes the app."
+    }
+  }
+}
