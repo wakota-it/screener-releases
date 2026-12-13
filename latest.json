@@ -1,10 +1,10 @@
 {
   "macos": {
-    "version": "1.1.1",
-    "url": "https://github.com/wakota-it/screener-releases/releases/tag/macos-v1.1.1",
+    "version": "1.2.0",
+    "url": "https://github.com/wakota-it/screener-releases/releases/tag/macos-v1.2.0",
     "notes": {
-      "pl": "Poprawka: zakładka „Skróty” w ustawieniach nie zamyka już aplikacji.",
-      "en": "Fix: the Shortcuts settings tab no longer crashes the app."
+      "pl": "Sprawdzanie aktualizacji: Screener sam proponuje nowe wersje.",
+      "en": "Update check: Screener now offers new versions itself."
     }
   }
 }
