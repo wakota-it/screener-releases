@@ -1,10 +1,10 @@
 {
   "macos": {
-    "version": "1.2.0",
-    "url": "https://github.com/wakota-it/screener-releases/releases/tag/macos-v1.2.0",
+    "version": "1.2.1",
+    "url": "https://github.com/wakota-it/screener-releases/releases/tag/macos-v1.2.1",
     "notes": {
-      "pl": "Sprawdzanie aktualizacji: Screener sam proponuje nowe wersje.",
-      "en": "Update check: Screener now offers new versions itself."
+      "pl": "Poprawka: zrzut przewijany zaznaczonego okna przeglądarki znów rejestruje przewijanie.",
+      "en": "Fix: scrolling capture of a selected browser window records scrolling again."
     }
   }
 }
